@@ -99,7 +99,7 @@ Je suis ouvert aux opportunités professionnelles, aux collaborations et aux éc
 - **LinkedIn :** [Mon profil LinkedIn](LIEN_LINKEDIN)
 - **Email :** [Mon adresse email](mailto:TON_EMAIL)
 - **GitHub :** [Mes projets](LIEN_GITHUB)
-- **Portfolio :** [Visiter mon portfolio](LIEN_PORTFOLIO)
+- **Portfolio :** [Visiter mon portfolio]( https://rbouna.github.io/Portfolio-Data-Analyst/)
 
 ---
 
